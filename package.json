@@ -1,4 +1,4 @@
-﻿{
+{
   "name": "todo-api-simple",
   "version": "1.0.0",
   "description": "",
@@ -12,8 +12,9 @@
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
-    "express": "^5.2.1",
-    "dotenv": "^16.1.4"
+    "cors": "^2.8.6",
+    "dotenv": "^16.1.4",
+    "express": "^5.2.1"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"
